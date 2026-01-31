@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drive Safe</title>
+
+<style>
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(lightblue, black, white);
+    overflow-x:hidden;
+}
+nav{
+    position: fixed;
+    top:0;
+    width:100%;
+    background: black;
+    padding:15px;
+    z-index:1000;
+}
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+nav ul a{
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+    font-size:20px;
+}
+nav ul a:hover{
+    color:yellow;
+}
+section{
+    min-height:100vh;
+    padding:120px 50px;
+}
+#home{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+#home img{
+    width:600px;
+    max-width:100%;
+}
+#home h1{
+    font-size:80px;
+    color:white;
+    background: linear-gradient(to right ,black,#FF6B81,#AD1457,black);
+    padding:20px;
+}
+#home p{
+    font-size:30px;
+    color:white;
+}
+.cards{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+.card{
+    background: linear-gradient(to right ,black,cyan,black);
+    padding:50px;
+    border-radius:40px;
+    color:#00004d;
+    margin:20px;
+    font-size:22px;
+    text-align:center;
+    width:300px;
+}
+#about{
+    background: linear-gradient(to right ,black,lightblue,black);
+    color:white;
+}
+#about h2{
+    font-size:60px;
+}
+#about p{
+    font-size:24px;
+    max-width:800px;
+}
+#services h2{
+    color: aqua;
+    font-size:60px;
+    text-align:center;
+}
+.service-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    margin-top:50px;
+}
+.service{
+    color:aliceblue;
+    border:1px solid white;
+    padding:50px;
+    font-size:22px;
+}
+#contact{
+    background: linear-gradient(to right ,black,lightblue,black);
+    color:white;
+}
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border:none;
+}
+.contact-form button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#FF6B81;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+.contact-form button:hover{
+    background:#AD1457;
+}
+@media(max-width:600px){
+    nav ul{
+        flex-direction:column;
+    }
+    #home{
+        text-align:center;
+    }
+    #home h1{
+        font-size:50px;
+    }
+    .service-box,
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+}
+@media (max-width: 600px) {
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul a{
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    section{
+        padding: 100px 20px;
+    }
+    #home{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #home h1{
+        font-size: 45px;
+    }
+
+    #home p{
+        font-size: 20px;
+    }
+
+    #home img{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .cards{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+        font-size: 18px;
+    }
+    #about h2{
+        font-size: 40px;
+        text-align: center;
+    }
+
+    #about p{
+        font-size: 18px;
+        text-align: center;
+    }
+    .service-box{
+        grid-template-columns: 1fr;
+    }
+
+    .service{
+        font-size: 18px;
+        padding: 30px;
+    }
+    .contact-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .contact-form button{
+        width: 100%;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    nav ul a{
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+
+    #home h1{
+        font-size: 60px;
+    }
+
+    #home p{
+        font-size: 24px;
+    }
+
+    #home img{
+        width: 80%;
+        margin: auto;
+    }
+    .card{
+        width: 45%;
+        font-size: 20px;
+    }
+    .service-box{
+        grid-template-columns: 1fr 1fr;
+    }
+    .contact-container{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+<nav>
+    <ul>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#contact">CONTACT</a>
+    </ul>
+</nav>
+<section id="home">
+    <div>
+        <h1>DRIVE<br>SAFE</h1>
+        <p>Protecting your journey</p>
+    </div>
+    <img src="car.jpg" alt="Car">
+</section>
+
+<div class="cards">
+    <div class="card">Affordable Coverage</div>
+    <div class="card">Personalized Service</div>
+    <div class="card">20 Years Experience</div>
+</div>
+<section id="about">
+    <h2>ABOUT US</h2>
+    <p>
+        We specialize in comprehensive auto insurance.  
+        Our mission is to provide affordable coverage options
+        with personalized service to keep you safe on the road.
+        Components: Cars typically have four wheels, doors, windows,
+         headlights, a boot (trunk), a steering wheel, and seating for passengers.
+Power: Most vehicles use internal combustion engines (petrol/diesel/CNG) or electric batteries.<br>
+Controls: Modern cars feature steering wheels, accelerator/brake pedals, turn signals, and digital.
+To effectively describe a car for sale, key details must be included to build trust: 
+Essentials: Make, model, year, trim level, engine type, transmission (auto/manual), and mileage.
+Condition: Exterior and interior, including any damage, scratches, or wear-and-tear.
+History: Maintenance records, number of owners, and accident history (VIN lookup).
+Features: Notable upgrades, safety features (airbags, ABS), technology (navigation, infotainment),
+ and comfort options (leather seats, sunroof)
+  <br> mostly useable for customer services.
+    </p>
+</section>
+<section id="services">
+    <h2>COVERAGE OPTIONS</h2>
+    <div class="service-box">
+        <div class="service">Policy Customization</div>
+        <div class="service">Claims Assistance</div>
+        <div class="service">Roadside Support</div>
+        <div class="service">Policy Review</div>
+    </div>
+</section>
+<section id="contact">
+    <h2>CONTACT US</h2>
+    <div class="contact-container">
+        <div>
+            <h3>Get In Touch</h3>
+            <p>Email: support@drivesafe.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: City Center, India</p>
+        </div>
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Message"></textarea>
+            <button>Send Message</button>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
